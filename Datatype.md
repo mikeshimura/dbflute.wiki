@@ -26,3 +26,9 @@ df.MysqlTime, df.MysqlNullTime, df.MysqlDate, df.MysqlNullDate, df.MysqlTimestam
 ## Byte Array ##
 
 []byte
+
+## Null対応型について ##
+
+Null対応型は ValidというFieldを持っていて、これが　falseの場合は、nullを表します。
+
+また引数設定時、いちいちnew()にて作成し、Valid=trueおよび値の設定をするのは面倒ですので、　df.Xxxxxにて　作成するHelper Methodを用意してあります。（Null以外も日付・時刻型には用意）
