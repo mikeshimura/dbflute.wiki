@@ -7,6 +7,10 @@ Javaのソースコードの生成場所は変更しても構いません。
 
 [使用方法例](https://github.com/mikeshimura/dbflute/wiki/Tutorial)
 
+各データベースの項目対応表は下記です。
+[Postgresql](https://github.com/mikeshimura/dbflute/wiki/postgres)
+[Mysql](https://github.com/mikeshimura/dbflute/wiki/mysql)
+[SQL Server](https://github.com/mikeshimura/dbflute/wiki/sqlserver)
 
 ## 現在の機能 ##
 
