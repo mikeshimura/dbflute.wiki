@@ -22,6 +22,16 @@ mydbfluteフォルダーの中に、Versionのフォルダー以下に解凍し�
 [DBFluteクライアント](http://dbflute.seasar.org/ja/manual/function/generator/client/index.html)
 
 なお　この中の _project.bat(sh) の set DBFLUTE_HOME=が上記DBFluteエンジンのフォルダーになっている必要があります。
+## 依存ライブラリ ##
+github.com/cihub/seelog  log
+
+github.com/djimenez/iconv-go 文字種変換
+
+github.com/lib/pq Postgresql Driver (pq.NullTimeを使用のため他のDB使用時も必須）
+
+github.com/go-sql-driver/mysql Mysql Driver
+
+github.com/denisenkom/go-mssqldb Sql Server Driver
 
 ## dfpropの設定 ##
 
