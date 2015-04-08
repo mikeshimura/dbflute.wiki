@@ -4,7 +4,7 @@ outside SQLのpmbのパラメータは、下記のDatatypeのみ使用可能で�
 
 ## 文字型 ##
 
-string, sql.NullString
+string, df.NullString　(sql.NullStringも使用出来ますが自動作成はdf.NullStringになります。sqlserverで outside sql自動作成時にdate型が NullStringと判定されるJava Driverのエラー回避のため）
 
 ## 数値型 ##
 

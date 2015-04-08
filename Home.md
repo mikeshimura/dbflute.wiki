@@ -5,6 +5,8 @@ Javaのソースコードの生成場所は変更しても構いません。
 
 [Install方法リンク](https://github.com/mikeshimura/dbflute/wiki/Install)
 
+[使用方法例](https://github.com/mikeshimura/dbflute/wiki/Tutorial)
+
 
 ## 現在の機能 ##
 

@@ -36,3 +36,7 @@ goPackageBaseを指定して下さい。　このadf以下に作成されます�
     	# The basic information for Go version.
        ; goOutputDirectory = ../src
        ; goPackageBase = dbflute
+
+outsideSqlDefinitionMap.dfpropの設定
+    
+       ; sqlDirectory =  ..\src\dbflute\adf\bhv\sql
