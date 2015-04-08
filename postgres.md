@@ -1,12 +1,12 @@
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
+| データベース項目  | Not Null         |Null  |
+| ------------- |:-----------------:| :-----------------:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+int|int64|sql.NullInt64
 
 
-PostgreSQL_int=int64_sql.NullInt64
 PostgreSQL_int1=int64_sql.NullInt64
 PostgreSQL_int2=int64_sql.NullInt64
 PostgreSQL_int4=int64_sql.NullInt64
