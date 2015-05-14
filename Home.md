@@ -15,14 +15,16 @@ Javaのソースコードの生成場所は変更しても構いません。
 ## 現在の機能 ##
 
 - 対応データベースはPostgresql,Mysql,Sqlserverです。
-- 単独テーブルのSelectList,Insert,Update,Deleteをサポート
+- テーブルの　Insert,Update,Deleteをサポート
+- Relation Tableの SetupSelectやRelation Table項目での絞り込みに対応。
 - VersionNoによるUpdateはサポート
-- CommonColumnは未サポート（対応予定）
-- 複数テーブルのJoinは未サポート（対応予定）Outside SQLでカバー願います。
-- 検索条件は、単独テーブル内の項目であればLikeを含めて概ね対応。
+- CommonColumnもサポート
+- 検索条件は、Likeを含めて概ね対応。（InScopeクエリ、OR Scopeクエリも対応済）
 - Outside SQL（Two Way SQL)については、IF,ELSE、BEGINまで対応。FORは未サポート
 - Outside SQL IF文の評価内容については、日時関数未サポート（Nullチェックのみ対応）。　関数呼び出しも未サポート
-- なおJAVAバージョンのOutsideSQLと違い、Bhv内にFile情報を保持せず、pmb内に保持しています。このためpmb作成が必須となっています。
+- FetchFirstによる件数指定に対応
+- SelectCountに対応
+ なおJAVAバージョンのOutsideSQLと違い、Bhv内にFile情報を保持せず、pmb内に保持しています。このためpmb作成が必須となっています。
 - SelectList()で返される ResultSetで　Get(0)などとやると返されるのは、interface{}型なので、entity型に変換が必要です。
 - pmbにSelectList(),Execute()関数を実装しているので、これで呼び出します。
 - Transactionは、自分で作成し呼び出しパラメータに設定します。

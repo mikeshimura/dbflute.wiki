@@ -15,10 +15,10 @@ float8|float64|sql.NullFloat64
 numeric|df.Numeric|df.NullNumeric
 money|df.Numeric|df.NullNumeric
 bool|bool|sql.NullBool
-varchar|string|df.NullString
-char|string|df.NullString
-text|string|df.NullString
-bpchar|string|df.NullString
+varchar|string|sql.NullString
+char|string|sql.NullString
+text|string|sql.NullString
+bpchar|string|sql.NullString
 date|df.Date|df.NullDate
 datetz|df.Date|df.NullDate
 time|time.Time|pq.NullTime
