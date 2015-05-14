@@ -19,11 +19,11 @@ datetime2|df.Timestamp|df.NullTimestamp
 datetimeoffset|df.Timestamp|df.NullTimestamp
 time|time.Time|pq.NullTime
 timestamp|[]byte|[]byte
-char|string|df.NullString
-varchar|string|df.NullString
-nchar|string|df.NullString
-nvarchar|string|df.NullString
-text|string|df.NullString
-ntext|string|df.NullString
+char|string|sql.NullString
+varchar|string|sql.NullString
+nchar|string|sql.NullString
+nvarchar|string|sql.NullString
+text|string|sql.NullString
+ntext|string|sql.NullString
 binary|[]byte|[]byte
 varbinary|[]byte|[]byte
