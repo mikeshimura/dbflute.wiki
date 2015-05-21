@@ -13,3 +13,4 @@ pmbは必ず自動作成にします。
 
 呼び出しは xxxPmb.SelectList(tx) か　xxxPmb.Execute(tx)になります。
 
+なおHeroku等 GOPATHが設定できない場合は、環境変数のSQLPATHに sqlファイルのある PATHを設定して下さい。これが優先されます。
