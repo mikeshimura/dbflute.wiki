@@ -1,6 +1,10 @@
 下記リンクからDownloadして下さい。
 
-[dbflute go engine Version 0.1.0](https://github.com/mikeshimura/dbflute/wiki/dist/dbflute-go-0.1.0.zip )
+[dbflute go engine Version 0.1.1](https://github.com/mikeshimura/dbflute/wiki/dist/dbflute-go-0.1.1.zip )
+
+Verion 0.1.0からの変更点
+QueryUpdate, QueryDeleteに対応
+その他バグフィックス
 
 Verion 0.0.1からの変更点
 

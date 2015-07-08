@@ -2,7 +2,7 @@
 
 dfpropのSampleは下記の通り。
 
-importMapは import分の指定。　
+importMapは import分の指定。
 
 左側のKeyは同じにならなければ何でも良い。
 
